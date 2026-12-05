@@ -6,6 +6,7 @@ ChatGPT·Claude 같은 AI에게 **"화환 보내 줘"** 라고 말하면, 기버
 결혼식 축하화환, 장례식장 근조화환·근조 꽃바구니, 쌀화환, 오브제형 화환, 개업·이전 축하 화분, 승진·기념일 꽃다발을 전국 기버 직영점이 만들어 배송해요.
 
 - **서버 주소:** `https://giver.gift/api/mcp` (Streamable HTTP, 로그인 필요 없음)
+- **MCP 공식 등록소:** [`gift.giver/wreath`](https://registry.modelcontextprotocol.io/v0/servers?search=gift.giver/wreath)
 - **결제:** AI가 만든 링크를 열어 giver.gift에서 직접 해요. AI는 주문·결제를 하지 않아요.
 - **고객센터:** 1688-7032 · help@giver.gift · [giver.gift](https://giver.gift)
 
@@ -67,6 +68,7 @@ AI가 만든 주문서 링크에는 적어 주신 받는 분 성함·리본 문�
 This remote MCP server lets AI assistants search products and prices, check the earliest delivery time (KST), look up wedding halls and funeral homes with their wreath rules, and create a **prefilled order link**. The user reviews and pays on giver.gift; the server never places orders or takes payment.
 
 - Endpoint: `https://giver.gift/api/mcp` (Streamable HTTP, no auth)
+- MCP Registry: `gift.giver/wreath`
 - Tools: `search_products`, `check_delivery_time`, `find_venue`, `create_order_link`, `plan_bulk_order` (up to 30 deliveries), `giver_faq`
 - Contact: +82 1688-7032 · help@giver.gift
 
