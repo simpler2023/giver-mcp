@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.simpler2023/giver-wreath",
+  "title": "기버 화환 보내기 · Giver wreath & flower delivery (Korea)",
+  "description": "화환 보내기: 근조화환·축하화환·개업화분 가격, 식장 반입 규칙, 주문서 링크. Korean wreath delivery.",
+  "version": "1.0.0",
+  "websiteUrl": "https://giver.gift",
+  "repository": {
+    "url": "https://github.com/simpler2023/giver-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://giver.gift/api/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://giver.gift/img/giver-mcp-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ]
+}
